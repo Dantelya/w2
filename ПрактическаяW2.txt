@@ -1,0 +1,18 @@
+#include <cstdlib>
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+	cout << "Программа обратный отсчет" << endl;
+	int a = 0;
+	cout << "Введите целое положительное число: " << endl;
+	cin >> a;
+	while (a > 1) {
+		cout << "Отсчет: " << a << endl;
+		a = a - 1;
+	}
+
+	cout << "Отсчет: " << a << "\nСтарт!" << endl;
+	return 0;
+}
